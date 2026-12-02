@@ -1,0 +1,21 @@
+ let studentName25 = "Akshayan";
+        let studentAge25 = 20;
+        let studentEmail25 = "akshayan@gmail.com";
+        let studentAddress25 = "Batticaloa";
+        let studentId25 = 101;
+        let courseName25 = "JavaScript";
+        let registrationDate25 = "2026-12-01";
+        let registrationStatus25 = "Approved";
+        let totalMarks25 = 90;
+        let attendancePercentage25 = 85;
+
+        console.log(studentName25);
+        console.log(studentAge25);
+        console.log(studentEmail25);
+        console.log(studentAddress25);
+        console.log(studentId25);
+        console.log(courseName25);
+        console.log(registrationDate25);
+        console.log(registrationStatus25);
+        console.log(totalMarks25);
+        console.log(attendancePercentage25);

@@ -1,0 +1,10 @@
+console.log("studentName - Valid");
+        console.log("1student - Invalid");
+        console.log("student_age - Valid");
+        console.log("student-age - Invalid");
+        console.log("$price - Valid");
+        console.log("_total - Valid");
+        console.log("const - Invalid");
+        console.log("myAddress - Valid");
+        console.log("firstName - Valid");
+        console.log("@email - Invalid");
